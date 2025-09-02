@@ -1,0 +1,19 @@
+{
+  "name": "better-auth-temp",
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy --minify",
+    "format": "prettier --write \"**/*.{ts,tsx}\"",
+    "cf-typegen": "wrangler types --env-interface CloudflareBindings"
+  },
+  "dependencies": {
+    "better-auth": "^1.3.7",
+    "hono": "^4.9.5",
+    "zod": "^4.1.5"
+  },
+  "devDependencies": {
+    "prettier": "^3.6.2",
+    "wrangler": "^4.4.0"
+  }
+}
